@@ -60,10 +60,10 @@ export function renderField(): TemplateResult {
       <Section
         title="Custom children"
         canvasStyle="flex-direction:column;max-width:420px;width:100%"
-        desc="<p class='docs-page__desc' style='margin-bottom:var(--spacing-3)'>Pass any TemplateResult or trusted HTML string as <code>children</code>.</p>"
+        desc="<p class='docs-page__desc' style='margin-bottom:var(--space-3)'>Pass any TemplateResult or trusted HTML string as <code>children</code>.</p>"
         canvas={(
           <Field label="Avatar upload" id="avatar-upload" hint="PNG or JPG, max 2 MB.">
-            <input type="file" id="avatar-upload" accept="image/*" style="font-size:var(--text-body-sm-size)" />
+            <input type="file" id="avatar-upload" accept="image/*" style="font-size:var(--font-size-body-sm)" />
           </Field>
         )}
         code={`<Field label="Avatar upload" id="avatar-upload" hint="PNG or JPG, max 2 MB.">

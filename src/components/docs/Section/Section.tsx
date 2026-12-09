@@ -15,7 +15,7 @@ export function Section({ title, canvas, code, canvasStyle, desc }: SectionProps
     <div class="docs-section">
       <h2 class="docs-section__title">{title}</h2>
       {desc
-        ? <p class="docs-page__desc" style="margin-bottom:var(--spacing-3)">{raw(desc)}</p>
+        ? <p class="docs-page__desc" style="margin-bottom:var(--space-3)">{raw(desc)}</p>
         : null}
 
       <div class="docs-preview">

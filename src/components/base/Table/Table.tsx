@@ -26,8 +26,8 @@ export function Table({ columns, rows, striped = false, empty, class: className 
               colspan={columns.length}
               style={{
                 'text-align': 'center',
-                'color': 'var(--color-text-tertiary)',
-                'padding': 'var(--spacing-6)',
+                'color': 'var(--text-muted)',
+                'padding': 'var(--space-6)',
               }}
             >
               {empty ?? 'No data'}
