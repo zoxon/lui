@@ -11,7 +11,7 @@ describe('rEADME adoption workflow', () => {
     expect(readme).toContain('git clone https://github.com/zoxon/lui.git')
     expect(readme).toContain('pnpm install')
     expect(readme).toContain('src/components/base')
-    expect(readme).toContain('@zoxon/axiom')
+    expect(readme).toContain('src/tokens')
     expect(readme).toContain('src/styles')
     expect(packageJson.scripts).toMatchObject({
       build: 'pnpm lui build',

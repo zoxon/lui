@@ -22,13 +22,7 @@ No framework. No virtual DOM. No runtime state. Consumers render the string into
 
 ## Design Tokens
 
-Lui takes its tokens from [`@zoxon/axiom`](https://github.com/zoxon/axiom). `src/index.css` imports them once into the `tokens` layer:
-
-```css
-@import '@zoxon/axiom/tokens.css' layer(tokens);
-```
-
-Axiom defines the token names and the rules for their use. Lui does not copy the token files. Read the token list in `node_modules/@zoxon/axiom/src/tokens/`.
+The tokens of Lui are CSS custom properties in `src/tokens/`. `src/index.css` imports them once into the `tokens` layer. The names and the layers follow the rules of [Axiom](https://github.com/zoxon/axiom). Lui owns the token files and does not depend on a package for them.
 
 | Group | Names | Use in components |
 |---|---|---|
@@ -42,7 +36,7 @@ Axiom defines the token names and the rules for their use. Lui does not copy the
 
 Dark mode activates when `data-theme="dark"` is present on `:root`. The dark theme overrides semantic tokens only.
 
-To change the look of Lui, override semantic tokens in a layer after `tokens`. Do not edit the Axiom files.
+To change the look of Lui, edit the files in `src/tokens/`. Add new groups and tokens by the same pattern, and document them here.
 
 ---
 

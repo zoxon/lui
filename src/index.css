@@ -1,6 +1,6 @@
 @layer tokens, reset, base, components, utilities, overrides;
 
-@import '@zoxon/axiom/tokens.css' layer(tokens);
+@import './tokens/index.css' layer(tokens);
 @import 'normalize.css' layer(reset);
 
 @import './styles/reset.css';

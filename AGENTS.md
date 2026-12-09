@@ -24,6 +24,7 @@ src/
   components/docs/ # Docs-only components: Layout, Sidebar, Nav, Section, PageHeader, TokenGrid
   __tests__/       # One test file per component (+ html.test.ts)
     setup.ts        # Vitest toContain custom matcher (auto-stringifies TemplateResult)
+  tokens/          # CSS Custom Properties: colors, spacing, radius, shadows, typography
   styles/          # reset.css, base.css, components.css, docs.css
   utils/
     html.ts        # re-export shim from @zoxon/mater

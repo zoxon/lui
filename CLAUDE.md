@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Lui (`@zoxon/lui`) — minimalist, framework-free TypeScript/JSX component library. Components are pure functions returning `TemplateResult` from `@zoxon/mater` (no VDOM, no runtime framework). The repo is meant to be **cloned and adapted**, not installed from npm: the docs site under `src/pages/` is simultaneously the component catalogue and a runnable reference app, and `src/components/base/` and `src/styles/` are the intended customization points. Design tokens come from the `@zoxon/axiom` package; override them in a layer after `tokens`. `@zoxon/lui/config` is the one published entry point (`src/config.ts`), used by consumer `lui.config.ts` files.
+Lui (`@zoxon/lui`) — minimalist, framework-free TypeScript/JSX component library. Components are pure functions returning `TemplateResult` from `@zoxon/mater` (no VDOM, no runtime framework). The repo is meant to be **cloned and adapted**, not installed from npm: the docs site under `src/pages/` is simultaneously the component catalogue and a runnable reference app, and `src/components/base/`, `src/tokens/`, `src/styles/` are the intended customization points. The token names follow the rules of Axiom; Lui owns the token files. `@zoxon/lui/config` is the one published entry point (`src/config.ts`), used by consumer `lui.config.ts` files.
 
 `AGENTS.md` contains the authoritative component-authoring rules (file layout, JSX conventions, escaping rules, BEM naming, new-component checklist) — read it before adding or modifying a component.
 
