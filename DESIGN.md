@@ -44,20 +44,6 @@ Dark mode activates when `data-theme="dark"` is present on `:root`. The dark the
 
 To change the look of Lui, override semantic tokens in a layer after `tokens`. Do not edit the Axiom files.
 
----|---|
-| `--font-family-base` | `'Inter', system-ui, sans-serif` |
-| `--font-family-mono` | `'JetBrains Mono', 'Fira Code', monospace` |
-| `--text-heading-h1-size` | `24px` / weight `600` |
-| `--text-heading-h2-size` | `20px` / weight `600` |
-| `--text-heading-h3-size` | `16px` / weight `600` |
-| `--text-heading-h4-size` | `14px` / weight `600` |
-| `--text-body-lg-size` | `16px` |
-| `--text-body-md-size` | `14px` |
-| `--text-body-sm-size` | `12px` |
-| `--text-label-lg-size` | `14px` / weight `500` |
-| `--text-label-md-size` | `12px` / weight `500` |
-| `--text-label-sm-size` | `11px` / weight `500` |
-
 ---
 
 ## Component API Reference
