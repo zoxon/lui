@@ -24,7 +24,6 @@ src/
   components/docs/ # Docs-only components: Layout, Sidebar, Nav, Section, PageHeader, TokenGrid
   __tests__/       # One test file per component (+ html.test.ts)
     setup.ts        # Vitest toContain custom matcher (auto-stringifies TemplateResult)
-  tokens/          # CSS Custom Properties: colors, spacing, radius, shadows, typography
   styles/          # reset.css, base.css, components.css, docs.css
   utils/
     html.ts        # re-export shim from @zoxon/mater
@@ -126,7 +125,7 @@ Never use `innerHTML` assignment in docs runtime code.
 
 ## CSS Conventions
 
-- All values come from tokens (`var(--color-*)`, `var(--spacing-*)`, etc.) — no hardcoded hex/px
+- All values come from tokens (`var(--fill-*)`, `var(--text-*)`, `var(--space-*)`, etc.) — no hardcoded hex/px
 - Dark mode: `[data-theme="dark"]` on `:root` overrides all color tokens
 - Each component has its own CSS file in `src/styles/components/<name>.css`
 - Docs components have CSS in `src/styles/components/docs/<name>.css`

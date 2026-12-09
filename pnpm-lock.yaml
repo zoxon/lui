@@ -179,6 +179,9 @@ importers:
 
   .:
     dependencies:
+      '@zoxon/axiom':
+        specifier: 1.0.0
+        version: 1.0.0
       '@zoxon/eventor':
         specifier: 1.0.0
         version: 1.0.0
@@ -1067,6 +1070,11 @@ packages:
 
   '@vue/shared@3.5.44':
     resolution: {integrity: sha512-H82XLH0DjmSOdbEwO15x3QTo1f5PWEtv237eLpYKc0mqLu+B8hnq16lFWmuBmNurkeiG3wr+oM1FhOll/YVFRg==}
+
+  '@zoxon/axiom@1.0.0':
+    resolution: {integrity: sha512-LAS9xQOT7BHLmiXVuO0wgZdM9PzwnYqkJSjKO2tMeVPXGwwDVLHrHCLPLcEwJFmOX3KgULs/n5Tc0NYAj8+alg==}
+    engines: {node: '>=18'}
+    hasBin: true
 
   '@zoxon/eventor@1.0.0':
     resolution: {integrity: sha512-Do6DvIlmH6NkrW9bAND0i53eQv4ES4TdnqYq6cg4dkXV8WS+q92lgycWvS44V1FtNaoObp+8S3aCtymZSiSM0A==}
@@ -3719,6 +3727,8 @@ snapshots:
       '@vue/shared': 3.5.44
 
   '@vue/shared@3.5.44': {}
+
+  '@zoxon/axiom@1.0.0': {}
 
   '@zoxon/eventor@1.0.0': {}
 

@@ -18,7 +18,7 @@ The local docs site is both the component catalogue and a runnable reference app
 ## Customize
 
 - `src/components/base/` — UI primitives to adapt or compose.
-- `src/tokens/` and `src/styles/` — design tokens and global styling.
+- `src/styles/` — global styling. Tokens come from `@zoxon/axiom`; override them in your own layer.
 - `src/pages/` — runnable examples and documentation pages.
 
 Components use the existing Vite `@/` alias:
@@ -63,16 +63,15 @@ export function SaveAction() {
 
 ## Design tokens
 
-CSS Custom Properties defined in `src/tokens/`:
+Tokens come from [`@zoxon/axiom`](https://github.com/zoxon/axiom), imported in `src/index.css`:
 
-- `--color-*` — semantic colors (bg, text, border, accent)
-- `--spacing-*` — spacing scale (1–16)
-- `--radius-*` — border radius (sm, md, lg, full)
+- `--fill-*`, `--text-*`, `--border-*` — semantic colors
+- `--space-*` — spacing scale on a 4 px grid
+- `--border-radius-*` — border radius
 - `--shadow-*` — box shadows
-- `--text-*` — typography (size, weight, line-height)
-- `--font-family-*` — font stacks
+- `--font-*`, `--line-height-*` — font families, sizes, weights, and line heights
 
-Dark mode: set `data-theme="dark"` on `<html>`.
+Components use semantic tokens only. Dark mode: set `data-theme="dark"` on `<html>`. Override tokens in your own layer after `tokens`.
 
 ## Project structure
 
@@ -80,7 +79,6 @@ Dark mode: set `data-theme="dark"` on `<html>`.
 src/
   components/        # base components — Props interface + TemplateResult function
   icons/             # SVG source files (ui/*.svg)
-  tokens/            # CSS Custom Properties
   styles/            # reset, base, components layers
   components/docs/   # docs-only layout, nav, page header, token grid
   pages/             # Docs page renderers

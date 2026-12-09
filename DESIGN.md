@@ -22,83 +22,29 @@ No framework. No virtual DOM. No runtime state. Consumers render the string into
 
 ## Design Tokens
 
-Defined as CSS Custom Properties in `src/tokens/`. Applied globally via `src/index.css`.
+Lui takes its tokens from [`@zoxon/axiom`](https://github.com/zoxon/axiom). `src/index.css` imports them once into the `tokens` layer:
 
-### Colors
+```css
+@import '@zoxon/axiom/tokens.css' layer(tokens);
+```
 
-| Token | Light | Dark |
+Axiom defines the token names and the rules for their use. Lui does not copy the token files. Read the token list in `node_modules/@zoxon/axiom/src/tokens/`.
+
+| Group | Names | Use in components |
 |---|---|---|
-| `--color-bg-canvas` | `#FFFFFF` | `#0F172A` |
-| `--color-bg-default` | `#F8FAFC` | `#1E293B` |
-| `--color-bg-subtle` | `#F1F5F9` | `#334155` |
-| `--color-bg-muted` | `#E2E8F0` | `#475569` |
-| `--color-bg-inverse` | `#0F172A` | `#F8FAFC` |
-| `--color-text-primary` | `#0F172A` | `#F1F5F9` |
-| `--color-text-secondary` | `#475569` | `#94A3B8` |
-| `--color-text-tertiary` | `#94A3B8` | `#475569` |
-| `--color-text-disabled` | `#CBD5E1` | `#334155` |
-| `--color-text-inverse` | `#FFFFFF` | `#0F172A` |
-| `--color-border-default` | `#E2E8F0` | `#1E293B` |
-| `--color-border-subtle` | `#F1F5F9` | `#0F172A` |
-| `--color-border-strong` | `#CBD5E1` | `#334155` |
-| `--color-accent-default` | `#0F172A` | `#F1F5F9` |
-| `--color-accent-hover` | `#1E293B` | `#FFFFFF` |
-| `--color-accent-muted` | `#F1F5F9` | `#1E293B` |
-| `--color-accent-on-accent` | `#FFFFFF` | `#0F172A` |
-| `--color-success-default` | `#16A34A` | `#4ADE80` |
-| `--color-success-bg` | `#F0FDF4` | `#052E16` |
-| `--color-warning-default` | `#D97706` | `#FCD34D` |
-| `--color-warning-bg` | `#FFFBEB` | `#1C1200` |
-| `--color-error-default` | `#DC2626` | `#FCA5A5` |
-| `--color-error-bg` | `#FEF2F2` | `#1F0A0A` |
-| `--color-info-default` | `#2563EB` | `#93C5FD` |
-| `--color-info-bg` | `#EFF6FF` | `#0F1E3D` |
+| Palette | `--color-*` | Never. Only semantic tokens use it. |
+| Fill | `--fill-*` | Backgrounds: `background`, `surface`, `muted`, `subtle`, `interactive`, `inverse`, and the feedback states. |
+| Text | `--text-*` | Text colour: `primary`, `secondary`, `muted`, `disabled`, `interactive`, `inverse`, and the feedback states. |
+| Border | `--border-*` | `base`, `subtle`, `strong`. |
+| Space | `--space-*` | The 4 px grid. |
+| Radius, shadow, z-index | `--border-radius-*`, `--shadow-*`, `--z-index-*` | Theme agnostic. |
+| Typography | `--font-*`, `--line-height-*` | Families (`--font-primary`, `--font-mono`), sizes (`--font-size-*`), weights (`--font-weight-*`), and line heights. |
 
-Dark mode activates when `data-theme="dark"` is present on `:root`.
+Dark mode activates when `data-theme="dark"` is present on `:root`. The dark theme overrides semantic tokens only.
 
-### Spacing (4px base grid)
+To change the look of Lui, override semantic tokens in a layer after `tokens`. Do not edit the Axiom files.
 
-| Token | Value |
-|---|---|
-| `--spacing-1` | `4px` |
-| `--spacing-2` | `8px` |
-| `--spacing-3` | `12px` |
-| `--spacing-4` | `16px` |
-| `--spacing-5` | `20px` |
-| `--spacing-6` | `24px` |
-| `--spacing-8` | `32px` |
-| `--spacing-10` | `40px` |
-| `--spacing-12` | `48px` |
-| `--spacing-16` | `64px` |
-| `--spacing-20` | `80px` |
-
-### Border Radius
-
-| Token | Value |
-|---|---|
-| `--radius-none` | `0` |
-| `--radius-xs` | `2px` |
-| `--radius-sm` | `4px` |
-| `--radius-md` | `6px` |
-| `--radius-lg` | `8px` |
-| `--radius-xl` | `12px` |
-| `--radius-2xl` | `16px` |
-| `--radius-full` | `9999px` |
-
-### Shadows
-
-| Token | Value |
-|---|---|
-| `--shadow-xs` | `0 1px 2px rgba(0,0,0,.06)` |
-| `--shadow-sm` | `0 1px 3px rgba(0,0,0,.1), 0 1px 2px rgba(0,0,0,.06)` |
-| `--shadow-md` | `0 4px 6px -1px rgba(0,0,0,.1), 0 2px 4px -1px rgba(0,0,0,.06)` |
-| `--shadow-lg` | `0 10px 15px -3px rgba(0,0,0,.1), 0 4px 6px -2px rgba(0,0,0,.05)` |
-| `--shadow-xl` | `0 20px 25px -5px rgba(0,0,0,.1), 0 10px 10px -5px rgba(0,0,0,.04)` |
-
-### Typography
-
-| Token | Value |
-|---|---|
+---|---|
 | `--font-family-base` | `'Inter', system-ui, sans-serif` |
 | `--font-family-mono` | `'JetBrains Mono', 'Fira Code', monospace` |
 | `--text-heading-h1-size` | `24px` / weight `600` |
