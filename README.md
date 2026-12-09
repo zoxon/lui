@@ -73,6 +73,7 @@ CSS Custom Properties in `src/tokens/`. The names follow the rules of [Axiom](ht
 - `--border-radius-*` — border radius
 - `--shadow-*` — box shadows
 - `--font-*`, `--line-height-*` — font families, sizes, weights, and line heights
+- `--duration-*`, `--easing-*` — motion
 
 Components use semantic tokens only. Dark mode: set `data-theme="dark"` on `<html>`. Change the files in `src/tokens/` to adapt Lui to your product.
 

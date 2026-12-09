@@ -27,12 +27,13 @@ The tokens of Lui are CSS custom properties in `src/tokens/`. `src/index.css` im
 | Group | Names | Use in components |
 |---|---|---|
 | Palette | `--color-*` | Never. Only semantic tokens use it. |
-| Fill | `--fill-*` | Backgrounds: `background`, `surface`, `muted`, `subtle`, `interactive`, `inverse`, and the feedback states. |
+| Fill | `--fill-*` | Backgrounds: `background`, `surface`, `muted`, `subtle`, `interactive`, `inverse`, the feedback states, and `brand` (the logo mark). |
 | Text | `--text-*` | Text colour: `primary`, `secondary`, `muted`, `disabled`, `interactive`, `inverse`, and the feedback states. |
 | Border | `--border-*` | `base`, `subtle`, `strong`. |
 | Space | `--space-*` | The 4 px grid. |
 | Radius, z-index | `--border-radius-*`, `--z-index-*` | Theme agnostic. |
 | Shadow | `--shadow-*` | Has a dark variant, because a shadow needs more weight on a dark surface. |
+| Motion | `--duration-*`, `--easing-*` | Short and crisp, with no overshoot. `--duration-slower` is for a rare brand moment, such as the logo. |
 | Typography | `--font-*`, `--line-height-*` | Families (`--font-primary`, `--font-mono`), sizes (`--font-size-*`), weights (`--font-weight-*`), and line heights. |
 
 Dark mode activates when `data-theme="dark"` is present on `:root`. The dark theme overrides semantic tokens only.
