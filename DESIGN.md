@@ -31,7 +31,8 @@ The tokens of Lui are CSS custom properties in `src/tokens/`. `src/index.css` im
 | Text | `--text-*` | Text colour: `primary`, `secondary`, `muted`, `disabled`, `interactive`, `inverse`, and the feedback states. |
 | Border | `--border-*` | `base`, `subtle`, `strong`. |
 | Space | `--space-*` | The 4 px grid. |
-| Radius, shadow, z-index | `--border-radius-*`, `--shadow-*`, `--z-index-*` | Theme agnostic. |
+| Radius, z-index | `--border-radius-*`, `--z-index-*` | Theme agnostic. |
+| Shadow | `--shadow-*` | Has a dark variant, because a shadow needs more weight on a dark surface. |
 | Typography | `--font-*`, `--line-height-*` | Families (`--font-primary`, `--font-mono`), sizes (`--font-size-*`), weights (`--font-weight-*`), and line heights. |
 
 Dark mode activates when `data-theme="dark"` is present on `:root`. The dark theme overrides semantic tokens only.
